@@ -1,44 +1,40 @@
 <script setup lang="ts">
 const services = [
-  {
-    name: 'Custom PowerChart Integrations',
-    dot: 'bg-primary ring-primary/30',
-    description:
-      'Custom functionality built directly into clinician-facing PowerChart workflows — embedded into the tools your team already uses, not bolted on as a separate system.',
-  },
-  {
-    name: 'Data Interoperability & Interfacing',
-    dot: 'bg-interop-blue ring-interop-blue/30',
-    description:
-      'Connecting PowerChart to the other systems your hospital network already runs, so data moves between them without manual re-entry.',
-  },
+  { name: 'PowerChart workflow design', description: 'Custom workflows and optimization built around how your teams actually work.' },
+  { name: 'Documentation & decision support', description: 'Clinical documentation and decision-support tools that reduce cognitive load.' },
+  { name: 'Canadian regulatory & reporting', description: 'Adaptations for Ontario and Canadian reporting requirements that U.S. builds miss.' },
+  { name: 'Configuration & extension', description: 'Getting more out of the Cerner functionality you already own.' },
+  { name: 'Usability optimization', description: 'Clinician-centred design that cuts clicks and administrative burden.' },
 ]
 </script>
 
 <template>
-  <section id="what-we-do" class="border-t border-grid-line bg-paper py-20 md:py-28">
-    <div class="mx-auto max-w-6xl px-6 md:px-8">
-      <h2 class="max-w-xl font-display text-3xl font-extrabold leading-tight text-ink md:text-4xl">
-        What We Do
-      </h2>
-
-      <div class="mt-12 grid gap-12 md:grid-cols-2 md:gap-0 md:divide-x md:divide-grid-line">
-        <div v-for="service in services" :key="service.name" class="md:pr-12 md:[&:nth-child(2)]:pl-12">
-          <span class="inline-flex items-center gap-2">
-            <span class="h-2.5 w-2.5 shrink-0 rounded-full ring-2" :class="service.dot" />
-          </span>
-          <h3 class="mt-3 font-display text-xl font-bold text-ink">{{ service.name }}</h3>
-          <p class="mt-3 max-w-md text-base leading-relaxed text-ink/70">{{ service.description }}</p>
-        </div>
+  <section id="services" class="border-y border-line bg-surface">
+    <div class="mx-auto flex max-w-[1200px] flex-col gap-12 px-6 py-20 md:px-8 md:py-26">
+      <div class="flex max-w-[720px] flex-col gap-4">
+        <p class="eyebrow text-primary">What we do</p>
+        <h2 class="font-display text-[clamp(2rem,4vw,2.625rem)] leading-[1.1] font-semibold tracking-[-0.02em]">
+          Developers for hire, fluent in PowerChart.
+        </h2>
+        <p class="text-lg leading-[1.6] text-body">
+          We design, build and implement EMR enhancements that sit inside existing Cerner workflows — minimizing
+          disruption and maximizing adoption.
+        </p>
       </div>
 
-      <div class="mt-14 flex items-start gap-3 rounded-md border border-advisory-amber/25 bg-advisory-amber/[0.06] px-5 py-4">
-        <span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-advisory-amber ring-2 ring-advisory-amber/30" />
-        <p class="text-sm leading-relaxed text-ink/70">
-          Our full service catalog and case studies are being added here — check back soon,
-          or <a href="mailto:info@statusgreensolutions.ca" class="font-semibold text-ink underline decoration-advisory-amber/50 underline-offset-2 hover:text-primary">get in touch</a>
-          in the meantime.
-        </p>
+      <div class="flex flex-wrap gap-5">
+        <div v-for="(s, i) in services" :key="s.name"
+          class="flex min-w-0 flex-[1_1_340px] flex-col gap-2.5 rounded-lg border border-line p-7">
+          <span class="font-display text-[15px] font-semibold text-primary">{{ String(i + 1).padStart(2, '0') }}</span>
+          <h3 class="text-xl font-semibold">{{ s.name }}</h3>
+          <p class="leading-[1.6] text-muted">{{ s.description }}</p>
+        </div>
+        <div class="flex min-w-0 flex-[1_1_340px] flex-col gap-2.5 rounded-lg bg-mint p-7">
+          <h3 class="text-xl font-semibold">Something else?</h3>
+          <p class="leading-[1.6] text-body">If it lives in your EMR and slows your team down, describe it to us.</p>
+          <a href="mailto:info@statusgreensolutions.ca"
+            class="pt-1 font-semibold text-primary underline hover:text-primary-hover">info@statusgreensolutions.ca</a>
+        </div>
       </div>
     </div>
   </section>

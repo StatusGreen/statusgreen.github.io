@@ -1,29 +1,66 @@
 @import "tailwindcss";
 
-@import "@fontsource/plus-jakarta-sans/600.css";
-@import "@fontsource/plus-jakarta-sans/700.css";
-@import "@fontsource/plus-jakarta-sans/800.css";
-@import "@fontsource/ibm-plex-mono/500.css";
-@import "@fontsource/ibm-plex-mono/600.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
 
 @theme {
-  --color-primary: #004f3b;
-  --color-highlight: #6ae861;
-  --color-interop-blue: #2f6fed;
-  --color-advisory-amber: #f5a524;
-  --color-paper: #faf8f4;
-  --color-grid-line: #e8e4da;
-  --color-ink: #1c1a15;
-  --color-surface-dark: #1f2937;
-  --color-neutral-white: #fbf9fa;
-  --color-divider-gray: #9ca3af;
+  /* Ground & surfaces */
+  --color-paper: #f5f7f6;
+  --color-surface: #ffffff;
+  --color-mint: #eaf2ee;
+  --color-primary-tint: #e6eeea;
 
-  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
-  --font-body: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  /* Ink */
+  --color-ink-strong: #0b1814;
+  --color-ink: #12201b;
+  --color-body: #3e4f48;
+  --color-muted: #4a5a54;
+  --color-subtle: #5a6b64;
+
+  /* Lines */
+  --color-line: #dce4e0;
+  --color-line-soft: #e8eeeb;
+  --color-line-strong: #b9ccc4;
+  --color-line-dashed: #9db5ab;
+
+  /* Brand green */
+  --color-primary: #0f5c46;
+  --color-primary-hover: #0a3f30;
+  --color-signal: #22a863;
+  --color-signal-ring: #d3efdf;
+
+  /* Status chips: green = live/ready, blue = built to order */
+  --color-ok-ink: #136b43;
+  --color-ok-bg: #e3f5eb;
+  --color-info: #2f7db8;
+  --color-info-ink: #0f4e7a;
+  --color-info-bg: #e4eff8;
+
+  /* Dark forest band */
+  --color-forest: #0e2a22;
+  --color-forest-raised: #17402f;
+  --color-forest-ink: #e8f1ed;
+  --color-forest-muted: #b8cec5;
+  --color-neon: #3ddc84;
+  --color-neon-soft: #7fd9a8;
+  --color-neon-pale: #bff0d3;
+
+  /* Contact panel (on primary) */
+  --color-on-primary-muted: #d6ede2;
+  --color-on-primary-link: #e5fff0;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
 
   --radius-sm: 8px;
-  --radius-md: 16px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
   --radius-full: 999px;
 }
 
@@ -38,4 +75,17 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Eyebrow label above section headings */
+@utility eyebrow {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }

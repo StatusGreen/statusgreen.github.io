@@ -1,44 +1,72 @@
-<!-- SEED: established with the user before implementation; re-run /impeccable document once the header/footer and hero are rebuilt to this direction, to capture the actual tokens and components. -->
-
 ---
 name: Status Green Solutions
-description: A light "systems status board" — a bold green highlight, two-tone headline type, and functional status color, built for a hospital-IT audience.
+description: A calm, light clinical-software look — cool off-white ground, one deep brand green, a dark forest band, and status chips that mean something — built for Canadian hospital leadership.
 colors:
-  primary: "#004f3b"
-  highlight: "#6ae861"
-  interop-blue: "#2f6fed"
-  advisory-amber: "#f5a524"
-  paper: "#faf8f4"
-  grid-line: "#e8e4da"
-  ink: "#1c1a15"
-  surface-dark: "#1f2937"
-  neutral-white: "#fbf9fa"
-  divider-gray: "#9ca3af"
+  paper: "#f5f7f6"
+  surface: "#ffffff"
+  mint: "#eaf2ee"
+  primary-tint: "#e6eeea"
+  ink-strong: "#0b1814"
+  ink: "#12201b"
+  body: "#3e4f48"
+  muted: "#4a5a54"
+  subtle: "#5a6b64"
+  line: "#dce4e0"
+  line-soft: "#e8eeeb"
+  line-strong: "#b9ccc4"
+  line-dashed: "#9db5ab"
+  primary: "#0f5c46"
+  primary-hover: "#0a3f30"
+  signal: "#22a863"
+  signal-ring: "#d3efdf"
+  ok-ink: "#136b43"
+  ok-bg: "#e3f5eb"
+  info: "#2f7db8"
+  info-ink: "#0f4e7a"
+  info-bg: "#e4eff8"
+  forest: "#0e2a22"
+  forest-raised: "#17402f"
+  forest-ink: "#e8f1ed"
+  forest-muted: "#b8cec5"
+  neon: "#3ddc84"
+  neon-soft: "#7fd9a8"
+  neon-pale: "#bff0d3"
+  on-primary-muted: "#d6ede2"
+  on-primary-link: "#e5fff0"
 typography:
   display:
-    fontFamily: "Plus Jakarta Sans, system-ui, sans-serif"
-    fontSize: "clamp(2.5rem, 6vw, 4.25rem)"
-    fontWeight: 800
+    fontFamily: "Space Grotesk, system-ui, sans-serif"
+    fontSize: "clamp(2.25rem, 5.5vw, 3.75rem)"
+    fontWeight: 600
     lineHeight: 1.05
-    letterSpacing: "-0.01em"
+    letterSpacing: "-0.025em"
+  heading:
+    fontFamily: "Space Grotesk, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 4vw, 2.625rem)"
+    fontWeight: 600
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  title:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 600
   body:
-    fontFamily: "system-ui, Avenir, Helvetica, Arial, sans-serif"
-    fontSize: "1rem"
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "1rem–1.25rem"
     fontWeight: 400
     lineHeight: 1.6
-  mono:
-    fontFamily: "IBM Plex Mono, ui-monospace, SFMono-Regular, monospace"
-    fontSize: "1rem"
+  eyebrow:
+    fontFamily: "Inter, system-ui, sans-serif"
+    fontSize: "0.875rem"
     fontWeight: 600
-    letterSpacing: "0.01em"
-  title:
-    fontFamily: "system-ui, Avenir, Helvetica, Arial, sans-serif"
-    fontSize: "1.5rem"
-    fontWeight: 700
-    lineHeight: "normal"
+    letterSpacing: "0.08em"
+    textTransform: uppercase
 rounded:
   sm: "8px"
-  md: "16px"
+  md: "10px"
+  lg: "14px"
+  xl: "16px"
+  2xl: "20px"
   full: "999px"
 ---
 
@@ -46,104 +74,108 @@ rounded:
 
 ## Overview
 
-**Creative North Star: "The Status Board"**
+**Creative North Star: "Built for Canada"**
 
-This redesign replaces the previous dark-console world ("The Green Light Protocol") with a light, structured status board: a plain warm paper ground, a bold green highlight used deliberately on the hero's key phrase, and functional status color instead of a purely achromatic palette. It's built from two references: Red Rover Health's bold two-tone headline treatment (a heavy sans headline with one phrase set in the accent color), and Teak's light, rounded, gridded-paper register with a monospace stat row and colored nav bullets — both translated for a hospital-IT audience rather than copied literally.
+The site reads like well-made clinical software: a cool off-white ground, plenty of air, one deep brand green carrying every action, and a single dark "forest" band for rhythm. The story it tells is the Canadian gap. EMRs are built for the U.S., and Status Green makes them work here. The hero headline acts that out by cycling through provinces and landing on "Canada."
 
-Two interpretive calls were made translating those references, worth confirming: **(1)** `terminal_banner.png` — PRODUCT.md records it as a confirmed brand commitment ("a systems-status/green-light metaphor consistent with the company name"), so rather than discarding it with the rest of the old dark world, it's kept alive as a smaller framed "console" proof module elsewhere on the page instead of the full-bleed header background. **(2)** Teak's nav uses decorative rainbow dots; here they're narrowed to three colors that carry real operational meaning (green = live, blue = interoperability, amber = advisory) rather than arbitrary decoration, matching PRODUCT.md's "controlled, precise, non-hype tone." Say so if either call is wrong.
+The tone is controlled, precise and calm, as a hospital-IT audience expects. Confidence comes from structure, clear status language and specific claims. Loud colour, illustration and hype play no part in it.
 
-The voice shifts from Quiet Confidence's flat restraint to something more assertive but still composed: confident, not clinical-cold. Bold type and one loud color moment are allowed; sprawling color, illustration, or gamified UI (Teak's literal register) are not — this is a hospital vendor's site, not a consumer app's.
-
-**Key Characteristics:**
-- Warm paper ground, a plain surface replacing the prior black console background — a grid-line texture was tried and deliberately dropped as a generated-UI cliché
-- One bold green highlight band per view, behind the hero's key phrase — a deliberate, loud moment, not a rare accent
-- Bold, two-tone display headlines: heavy sans weight, one phrase set in the highlight green
-- Monospace stat row for real proof numbers (years in business, hospital networks served)
-- Functional status-dot colors (green / blue / amber) in navigation and status chips — never decorative rainbow
-- Rounded geometry throughout (chips, cards, pill buttons) — reverses the previous no-radius rule
-- The terminal-banner asset survives as a framed proof module, not the page's dominant surface
+**Key characteristics:**
+- Cool off-white `paper` ground, with white `surface` bands to separate sections.
+- One brand green (`primary`) for buttons, links, eyebrows and the contact panel.
+- One dark `forest` band (How we work), plus dark cards for the ready-made solutions.
+- Status chips with real meaning: green means ready or available, blue means built to order.
+- A green status dot as the brand mark in the nav and footer, echoing the company name.
+- Space Grotesk headings over Inter body text.
+- Flat surfaces separated by hairline borders, with one soft shadow (the hero status card).
 
 ## Colors
 
-Mostly warm neutrals and one confident green, with two small functional colors reserved for status meaning.
+All colours are theme tokens in `src/style.css` (`@theme`). Use the token class (`bg-primary`, `text-body`, `border-line`) and never a raw hex value.
 
-### Primary
-- **Deep Signal Green** (`#004f3b` / `{colors.primary}`): The SG wordmark; also the fill for primary buttons and icon marks needing full brand weight.
+### Brand green
+- **Primary** (`{colors.primary}`): primary buttons, links, eyebrows on light grounds, and the contact panel fill. `primary-hover` is its hover state, and `primary-tint` is the hover fill for ghost buttons.
+- **Signal** (`{colors.signal}`): the status dot, used as the brand mark in the nav (with a `signal-ring` halo) and footer, and inside "Ready to deploy" chips.
 
-### Secondary
-- **Signal Green** (`#6ae861` / `{colors.highlight}`): The bold highlight band behind one phrase in the hero headline, borrowed from Teak's highlight treatment. Promoted from "rare confirmation glyph" (the old world) to a deliberate, loud headline device — see The Single Highlight Rule.
+### Neutrals (light)
+- **Paper** (`{colors.paper}`): page background.
+- **Surface** (`{colors.surface}`): white bands (audience strip, services) and the hero card.
+- **Mint** (`{colors.mint}`): the one tinted card ("Something else?").
+- **Ink scale:** `ink-strong` (hero h1), `ink` (default text, headings), `body` (lead paragraphs), `muted` (card copy), `subtle` (meta text, small labels).
+- **Line scale:** `line` (section and card borders), `line-soft` (rows inside a card), `line-strong` (ghost-button border), `line-dashed` (the open-ended "And more" card).
 
-### Tertiary
-- **Interop Blue** (`#2f6fed` / `{colors.interop-blue}`): Status-dot color reserved for data-interoperability context (nav, status chips).
-- **Advisory Amber** (`#f5a524` / `{colors.advisory-amber}`): Status-dot color reserved for advisory/attention context. Never used together decoratively — each carries one specific meaning wherever it appears.
+### Forest (dark)
+- **Forest** (`{colors.forest}`): the How we work band and the solution cards. `forest-raised` is the chip background on it.
+- **Text on forest:** `forest-ink` (default), `forest-muted` (body), white for headings.
+- **Neon accents on forest only:** `neon` (step rules, chip dot), `neon-soft` (eyebrows, step labels), `neon-pale` (chip text, and the eyebrow on the primary contact panel).
 
-### Neutral
-- **Warm Paper** (`#faf8f4` / `{colors.paper}`): The new page background, replacing the prior pure-white/black-only ground.
-- **Grid Line** (`#e8e4da` / `{colors.grid-line}`): Subtle borders and dividers on the paper ground (nav underline, hero/section rules, the service-column divider). Originally also used as a background texture grid; that application was tried, flagged by the design hook as a generated-UI cliché, and dropped — the token now lives only in structural lines, never as a decorative field.
-- **Warm Ink** (`#1c1a15` / `{colors.ink}`): Body text color — a warm near-black, not pure black, matching the paper ground.
-- **Slate Console** (`#1f2937` / `{colors.surface-dark}`): Kept from the prior world as the footer's dark closing band — deliberate contrast bookend against the now-light body.
-- **Paper White** (`#fbf9fa` / `{colors.neutral-white}`): The light logo variant, used on the dark footer band.
-- **Steel Divider** (`#9ca3af` / `{colors.divider-gray}`): The footer's divider rule.
+### Status
+- **OK:** `ok-bg` and `ok-ink` with a `signal` dot, for "Ready to deploy" and "Available now".
+- **Info:** `info-bg` and `info-ink` with an `info` dot, for "Built to order".
 
-### Named Rules
-**The Single Highlight Rule.** Exactly one phrase per view gets the `{colors.highlight}` treatment — a background band behind text, never a repeated or full-bleed application. This supersedes the old world's "Confirmation-Only Rule," which forbade green from being used this boldly; the new direction intentionally promotes green to a headline device, once per view, not scattered.
+### Named rules
+**The Status Semantics Rule.** Chip and dot colours always mean something: green is live or ready, blue is custom or to order. Never use them as decoration, and never add a third status colour without a third status.
 
-**The Status Semantics Rule.** `{colors.interop-blue}` and `{colors.advisory-amber}` are never decorative. They appear only where they mean something specific — a nav category, a status chip, a proof-point icon — keeping the added color functional rather than ornamental for a hospital-IT audience.
+**The Neon Stays Dark Rule.** The `neon` family appears only on `forest` or `primary` grounds. On light grounds it fails contrast and reads as a gimmick.
+
+**The One Shadow Rule.** Only the hero status card gets a shadow. Everything else is flat, separated by `line` borders or a change of background band.
 
 ## Typography
 
-**Display Font:** Plus Jakarta Sans (bold weights), with system-ui fallback
-**Body Font:** system-ui, Avenir, Helvetica, Arial, sans-serif (unchanged from the prior world)
-**Mono Font:** IBM Plex Mono, with system monospace fallback — a new role, for stat-row numerals
-
-**Character:** Heavy, slightly-rounded geometric display type paired with a plain body stack and a mono accent for numbers. The display face was chosen because both pinned references converge on the same shape independently — Red Rover Health's bold headline weight and Teak's rounded, friendly grotesk character — rather than defaulting to a generic display face.
+**Display and headings:** Space Grotesk, weights 500, 600 and 700, self-hosted via `@fontsource/space-grotesk`.
+**Body and UI:** Inter, weights 400, 500 and 600, self-hosted via `@fontsource/inter`.
 
 ### Hierarchy
-- **Display** (800, `clamp(2.5rem, 6vw, 4.25rem)`, 1.05 line-height): The hero headline — two-tone, with exactly one phrase in `{colors.highlight}`.
-- **Title** (700, 1.5rem, normal line-height): Section labels and the footer's "Contact Info" label — unchanged from the prior world.
-- **Body** (400, 1rem, 1.6 line-height): Running text. Line-height opened up from the prior 1.5 to read comfortably on the new paper ground.
-- **Mono/Label** (600, 1rem, mono, 0.01em tracking): Stat-row numerals (e.g., years in business, hospital networks served) — borrowed from Teak's stat row, applied to real PRODUCT.md proof points only.
+- **Display** (Space Grotesk 600, `clamp(2.25rem, 5.5vw, 3.75rem)`, 1.05, -0.025em): the hero h1 only.
+- **Heading** (Space Grotesk 600, `clamp(2rem, 4vw, 2.625rem)`, 1.1, -0.02em): section h2s.
+- **Card title** (Space Grotesk 600, 28px): solution cards. Service and step titles use Inter 600 at 20px.
+- **Eyebrow** (the `eyebrow` utility in `style.css`: Inter 600, 14px, uppercase, 0.08em tracking): the short label above every section heading, coloured `primary`, or `neon-soft` / `neon-pale` on dark grounds.
+- **Lead** (Inter 400, 18–20px, 1.55–1.65, `body` colour): the paragraph under a heading.
+- **Body** (Inter 400, 16px, 1.6, `muted` colour): card and step copy.
+- **Ordinals** (Space Grotesk 600, 15px, `primary` or `neon-soft`): "01"–"05" on services and "Step 1"–"Step 4" on the approach.
 
 ## Layout
 
-The page shell keeps its prior structure (full-height flex column, header and footer bookending the content) but the ground shifts from black to a plain Warm Paper surface. The header goes light: a nav bar with small colored status dots before each label (green/blue/amber, per The Status Semantics Rule), and the hero headline sits directly on the paper ground rather than inside a dark banner band. The existing terminal-banner asset is reframed as a smaller, contained "console" module — a proof point elsewhere on the page — rather than the full-bleed header background it was in the prior world. The footer keeps its dark Slate Console band unchanged in role, now reading as a deliberate contrast close against the lighter body above it.
-
-None of this is built yet — the current code (`src/App.vue`) still reflects the prior dark-console header/footer. This section describes the target to build toward, not an extracted fact.
-
-## Elevation & Depth
-
-Mostly flat, matching the paper-and-ink register: no heavy drop shadows. One soft ambient shadow is permitted under a single floating callout element (a status-confirmation bubble, echoing Teak's toast-style badge) — used once, not as a general card treatment.
+- **Container:** `max-w-[1200px] mx-auto`, with `px-6` padding on mobile and `md:px-8` from tablet up.
+- **Vertical rhythm:** sections use `py-20` on mobile and `md:py-28` from tablet up (`md:py-26` for services). The hero is a little tighter.
+- **Two-column pattern:** "Canadian gap" and "Who we serve" pair a heading column (`flex-[1_1_380px]`) with a content column (`flex-[1_1_480px]`) in a wrapping flex row, so they stack on their own with no breakpoints needed.
+- **Card grids:** wrapping flex with `gap-5` and `flex-[1_1_340px]` cards (`240px` for approach steps), so they reflow from 3 columns to 2 to 1.
+- **Band sequence:** paper (hero), surface strip (audience), paper (gap), surface (services), paper (solutions), forest (approach), paper (who), then the primary contact panel and the footer. Alternate grounds rather than stacking borders.
+- **Nav:** sticky, `bg-paper/95` with a backdrop blur. Inline links from `md` up, and a hamburger menu below `md`.
 
 ## Shapes
 
-Rounded geometry is now the default, reversing the prior world's no-radius rule: `{rounded.sm}` (8px) for status chips and dots, `{rounded.md}` (16px) for cards, `{rounded.full}` (999px, pill) for buttons and nav dot indicators.
+- `rounded-sm` (8px): nav button, small controls.
+- `rounded-md` (10px): hero CTA buttons.
+- `rounded-lg` (14px): service cards.
+- `rounded-xl` (16px): hero status card, solution cards.
+- `rounded-2xl` (20px): contact panel.
+- `rounded-full`: status chips and dots.
+
+Touch targets are at least 44px tall: `min-h-11` on the nav button and `min-h-13` on the hero CTAs.
 
 ## Components
 
-Nothing below is built yet — these are intended patterns for the next implementation pass, not extracted from working code.
-
-### Navigation
-- **Style:** Light bar on Warm Paper, logo left, nav labels each preceded by a small colored status dot (`{rounded.full}`, 8-10px) — green/blue/amber per The Status Semantics Rule, never decorative.
-
-### Hero
-- **Style:** Bold two-tone Display headline directly on the paper ground, one phrase carrying the `{colors.highlight}` band (The Single Highlight Rule). A Mono-styled stat row sits beneath the supporting copy, surfacing real PRODUCT.md numbers (years in business, hospital networks, team size) rather than invented metrics.
-
-### Console proof module
-- **Style:** The existing `terminal_banner.png` framed inside a contained card (`{rounded.md}`), used as a single proof point demonstrating the "systems status" metaphor — not the page's dominant surface.
-
-### Footer
-- **Style:** Unchanged from the prior world — Slate Console band, Paper White logo, contact block, Steel Divider rule, copyright line. See the prior scan-mode extraction for the exact structure; it still matches the live code.
+- **Nav (`TheNav`):** signal dot with halo plus the wordmark in Space Grotesk 600 at 19px. Links in Inter 500 at 15px, `body` colour, turning `primary` on hover. "Email us" is a primary button.
+- **Hero (`TheHero`):** eyebrow, a display h1 whose last line is a slot strip of province names in `primary`, ending on "Canada." (it shows "Canada." straight away under `prefers-reduced-motion`, and screen readers always get "Canada."), a lead paragraph, a primary button plus a ghost button, and the white status card listing products with OK or Info chips.
+- **Audience strip (`AudienceStrip`):** white band, a "Working with" label in `subtle`, and audience names in Space Grotesk 500 at 18px.
+- **Service cards (`WhatWeDo`):** bordered white cards with ordinal, title and body. The last card is the `mint` "Something else?" card with an email link.
+- **Solution cards (`ReadySolutions`):** forest cards with an "Available now" chip. A dashed-border "And more" card closes the row.
+- **Approach steps (`OurApproach`):** an ordered list on forest, each step topped by a 2px `neon` rule.
+- **Who we serve (`WhoWeServe`):** a list of audiences in Inter 500 at 20px, separated by `line` hairlines.
+- **Contact panel (`ContactCta`):** a `primary` panel. The email address itself is the call to action, set large in Space Grotesk with a thick underline. There is no form.
+- **Footer (`TheFooter`):** one line on paper with the signal dot, "Ontario, Canada" and an auto-updating copyright year.
 
 ## Do's and Don'ts
 
-### Do:
-- **Do** use `{colors.highlight}` exactly once per view, as a bold band behind one phrase — The Single Highlight Rule.
-- **Do** keep `{colors.interop-blue}` and `{colors.advisory-amber}` tied to real status meaning wherever they appear — The Status Semantics Rule.
-- **Do** surface only real PRODUCT.md numbers in the mono stat row; an invented metric is a factual claim, not a design choice.
-- **Do** preserve `terminal_banner.png` as a proof module rather than discarding it — it's a confirmed PRODUCT.md brand commitment, not incidental old-world debris.
+### Do
+- **Do** use theme tokens for every colour, radius and font. Add a token to `@theme` before using a new value.
+- **Do** keep status colours semantic (The Status Semantics Rule).
+- **Do** keep email as the only contact path. "No forms" is part of the voice.
+- **Do** write claims only from `PRODUCT.md`'s "Evidence on Hand", and use placeholders instead of invented stats.
 
-### Don't:
-- **Don't** repeat the highlight-green treatment more than once per view, or let it become a full-bleed fill — it stays a deliberate, rare loud moment even though it's now bold.
-- **Don't** add more than the three functional status colors (green/blue/amber), and don't use them decoratively — no rainbow nav, no arbitrary color-per-item.
-- **Don't** carry over Teak's gamified UI register (toy mockups, reward-badge copy, illustrated app chrome) — the audience is hospital IT leadership, not consumer app users.
-- **Don't** reintroduce the prior world's pure-black/pure-white-only palette or its no-radius rule; both are superseded here.
+### Don't
+- **Don't** use `neon` colours on light grounds, or add shadows beyond the hero card.
+- **Don't** add gradients, illustrations, emoji or decorative colour. The audience is hospital IT and administration leadership.
+- **Don't** add a second dark band next to the forest band. One dark moment per page keeps it meaningful.
+- **Don't** bring back the old system (warm paper `#faf8f4`, Plus Jakarta Sans, IBM Plex Mono, the bright-green `#6ae861` highlight band). It has been replaced.

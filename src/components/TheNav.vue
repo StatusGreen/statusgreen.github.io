@@ -3,21 +3,36 @@ import { ref } from 'vue'
 
 const mobileOpen = ref(false)
 
+const links = [
+  { href: '#services', label: 'Services' },
+  { href: '#solutions', label: 'Solutions' },
+  { href: '#approach', label: 'Approach' },
+  { href: '#who', label: 'Who we serve' },
+]
 </script>
 
 <template>
-  <header class="sticky top-0 z-40 border-b border-grid-line bg-paper/90 backdrop-blur-sm">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-8">
-      <div class="hidden items-center gap-4 md:flex">
-        <a href="mailto:info@statusgreensolutions.ca"
-          class="rounded-full bg-primary px-5 py-2 font-display text-sm font-semibold text-neutral-white transition-colors hover:bg-[#003d2d]">
-          Contact Us
+  <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-sm">
+    <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-6 py-5 md:px-8">
+      <a href="#top" class="flex items-center gap-2.5 text-ink no-underline">
+        <span class="h-3.5 w-3.5 rounded-full bg-signal ring-4 ring-signal-ring" aria-hidden="true" />
+        <span class="font-display text-[19px] font-semibold tracking-[-0.01em]">Status Green Solutions</span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-[15px] font-medium md:flex" aria-label="Primary">
+        <a v-for="link in links" :key="link.href" :href="link.href"
+          class="text-body transition-colors hover:text-primary">
+          {{ link.label }}
         </a>
-      </div>
+        <a href="mailto:info@statusgreensolutions.ca"
+          class="inline-flex min-h-11 items-center rounded-sm bg-primary px-5 py-3 text-white transition-colors hover:bg-primary-hover">
+          Email us
+        </a>
+      </nav>
 
       <button
         type="button"
-        class="flex h-10 w-10 items-center justify-center rounded-md md:hidden"
+        class="flex h-11 w-11 items-center justify-center rounded-sm md:hidden"
         :aria-expanded="mobileOpen"
         aria-controls="mobile-nav"
         aria-label="Toggle navigation menu"
@@ -31,11 +46,15 @@ const mobileOpen = ref(false)
       </button>
     </div>
 
-    <div v-if="mobileOpen" id="mobile-nav" class="border-t border-grid-line px-6 py-4 md:hidden">
-      <nav class="flex flex-col gap-4">
+    <div v-if="mobileOpen" id="mobile-nav" class="border-t border-line px-6 py-4 md:hidden">
+      <nav class="flex flex-col gap-1 text-base font-medium" aria-label="Primary">
+        <a v-for="link in links" :key="link.href" :href="link.href"
+          class="py-2.5 text-body hover:text-primary" @click="mobileOpen = false">
+          {{ link.label }}
+        </a>
         <a href="mailto:info@statusgreensolutions.ca"
-          class="mt-2 rounded-full bg-primary px-5 py-2.5 text-center font-display text-sm font-semibold text-neutral-white">
-          Contact Us
+          class="mt-2 inline-flex min-h-11 items-center justify-center rounded-sm bg-primary px-5 py-3 text-white">
+          Email us
         </a>
       </nav>
     </div>
