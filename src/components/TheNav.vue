@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import logo from '../assets/sg-logo.svg'
 
 const mobileOpen = ref(false)
 
@@ -14,9 +15,8 @@ const links = [
 <template>
   <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-sm">
     <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-6 py-5 md:px-8">
-      <a href="#top" class="flex items-center gap-2.5 text-ink no-underline">
-        <span class="h-3.5 w-3.5 rounded-full bg-signal ring-4 ring-signal-ring" aria-hidden="true" />
-        <span class="font-display text-[19px] font-semibold tracking-[-0.01em]">Status Green Solutions</span>
+      <a href="#top" class="flex items-center no-underline">
+        <img :src="logo" alt="Status Green Solutions" class="h-11 w-auto" width="95" height="44" />
       </a>
 
       <nav class="hidden items-center gap-7 text-[15px] font-medium md:flex" aria-label="Primary">

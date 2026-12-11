@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { onMounted } from 'vue'
+import { useSlotMachine, type SlotStep } from '../composables/useSlotMachine'
 
 // Slot-machine headline: words stacked bottom-up so the strip slides down and
 // each new word drops in from the top, ending on "Canada."
@@ -9,33 +10,19 @@ const SLOT_WORDS = [
   'Alberta.', 'Manitoba.', 'Canada.',
 ]
 const LINE = 1.12 // em, height of one slot row
-const last = SLOT_WORDS.length - 1
 const words = SLOT_WORDS.slice().reverse()
 
-const step = ref(0)
-const mode = ref<'none' | 'tick' | 'spin'>('none')
-const timers: number[] = []
+// Three slow ticks through the first provinces, then a long spin landing on "Canada."
+const SEQUENCE: SlotStep[] = [
+  { at: 2200, step: 1, mode: 'tick' },
+  { at: 4400, step: 2, mode: 'tick' },
+  { at: 6600, step: 3, mode: 'tick' },
+  { at: 8800, step: 'last', mode: 'spin' },
+]
 
-const stripStyle = computed(() => ({
-  transform: `translateY(-${((last - step.value) * LINE).toFixed(2)}em)`,
-  transition:
-    mode.value === 'tick' ? 'transform 0.6s cubic-bezier(0.34, 1.45, 0.64, 1)'
-    : mode.value === 'spin' ? 'transform 2.2s cubic-bezier(0.12, 0.7, 0.18, 1.04)'
-    : 'none',
-}))
-
-onMounted(() => {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    step.value = last
-    return
-  }
-  const at = (ms: number, fn: () => void) => timers.push(window.setTimeout(fn, ms))
-  at(2200, () => { step.value = 1; mode.value = 'tick' })
-  at(4400, () => { step.value = 2; mode.value = 'tick' })
-  at(6600, () => { step.value = 3; mode.value = 'tick' })
-  at(8800, () => { step.value = last; mode.value = 'spin' })
-})
-onBeforeUnmount(() => timers.forEach(clearTimeout))
+const { stripStyle, play: replayHeadline } = useSlotMachine(SLOT_WORDS.length, SEQUENCE, LINE)
+onMounted(replayHeadline)
+defineExpose({ replayHeadline })
 
 const products = [
   { name: 'Advanced Coder View', status: 'Ready to deploy', kind: 'ok' },
