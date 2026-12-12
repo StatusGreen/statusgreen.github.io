@@ -13,8 +13,8 @@
         clinical practice.
       </p>
       <p>
-        We focus exclusively on closing that gap — grounding every build in Canadian healthcare standards and
-        frontline clinician input, so your system supports care delivery here rather than working around it.
+        We close that gap from inside PowerChart, so your system supports care delivery here instead of working
+        around it.
       </p>
     </div>
   </section>

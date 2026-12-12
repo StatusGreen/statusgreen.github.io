@@ -118,7 +118,7 @@ All colours are theme tokens in `src/style.css` (`@theme`). Use the token class 
 
 **The Neon Stays Dark Rule.** The `neon` family appears only on `forest` or `primary` grounds. On light grounds it fails contrast and reads as a gimmick.
 
-**The One Shadow Rule.** Only the hero status card gets a shadow. Everything else is flat, separated by `line` borders or a change of background band.
+**The One Shadow Rule.** Only the hero status card gets a shadow (the `shadow-card` token). Everything else is flat, separated by `line` borders or a change of background band.
 
 ## Typography
 
@@ -128,19 +128,20 @@ All colours are theme tokens in `src/style.css` (`@theme`). Use the token class 
 ### Hierarchy
 - **Display** (Space Grotesk 600, `clamp(2.25rem, 5.5vw, 3.75rem)`, 1.05, -0.025em): the hero h1 only.
 - **Heading** (Space Grotesk 600, `clamp(2rem, 4vw, 2.625rem)`, 1.1, -0.02em): section h2s.
-- **Card title** (Space Grotesk 600, 28px): solution cards. Service and step titles use Inter 600 at 20px.
+- **Card title** (Space Grotesk 600, 28px, 1.15): solution cards. Service and step titles use Inter 600 at 20px.
 - **Eyebrow** (the `eyebrow` utility in `style.css`: Inter 600, 14px, uppercase, 0.08em tracking): the short label above every section heading, coloured `primary`, or `neon-soft` / `neon-pale` on dark grounds.
 - **Lead** (Inter 400, 18–20px, 1.55–1.65, `body` colour): the paragraph under a heading.
 - **Body** (Inter 400, 16px, 1.6, `muted` colour): card and step copy.
+- **Label** (Inter 600, 13px, the `text-label` token): status chips and the hero card kicker.
 - **Ordinals** (Space Grotesk 600, 15px, `primary` or `neon-soft`): "01"–"05" on services and "Step 1"–"Step 4" on the approach.
 
 ## Layout
 
 - **Container:** `max-w-[1200px] mx-auto`, with `px-6` padding on mobile and `md:px-8` from tablet up.
 - **Vertical rhythm:** sections use `py-20` on mobile and `md:py-28` from tablet up (`md:py-26` for services). The hero is a little tighter.
-- **Two-column pattern:** "Canadian gap" and "Who we serve" pair a heading column (`flex-[1_1_380px]`) with a content column (`flex-[1_1_480px]`) in a wrapping flex row, so they stack on their own with no breakpoints needed.
-- **Card grids:** wrapping flex with `gap-5` and `flex-[1_1_340px]` cards (`240px` for approach steps), so they reflow from 3 columns to 2 to 1.
-- **Band sequence:** paper (hero), surface strip (audience), paper (gap), surface (services), paper (solutions), forest (approach), paper (who), then the primary contact panel and the footer. Alternate grounds rather than stacking borders.
+- **Two-column pattern:** "Canadian gap" pairs a heading column (`flex-[1_1_380px]`) with a content column (`flex-[1_1_480px]`) in a wrapping flex row, so they stack on their own with no breakpoints needed.
+- **Card grids:** wrapping flex with `gap-5` and `flex-[1_1_340px]` cards, so they reflow from 3 columns to 2 to 1. Services and approach steps use `flex-[1_1_240px]`, so their four items sit in one row on desktop and two by two on tablet.
+- **Band sequence:** paper (hero), surface strip (audience), paper (gap), surface (services), paper (solutions), forest (approach), then the primary contact panel on paper and the footer. Alternate grounds rather than stacking borders.
 - **Nav:** sticky, `bg-paper/95` with a backdrop blur. Inline links from `md` up, and a hamburger menu below `md`.
 
 ## Shapes
@@ -152,17 +153,16 @@ All colours are theme tokens in `src/style.css` (`@theme`). Use the token class 
 - `rounded-2xl` (20px): contact panel.
 - `rounded-full`: status chips and dots.
 
-Touch targets are at least 44px tall: `min-h-11` on the nav button and `min-h-13` on the hero CTAs.
+Button touch targets are at least 44px tall: `min-h-11` on the nav button and `min-h-13` on the hero CTAs. Inline text links (desktop nav, email addresses) are exempt. Focus is a 2px `primary` outline at 3px offset, switching to `neon-pale` on `forest` and `primary` grounds; text selection uses `signal-ring`.
 
 ## Components
 
-- **Nav (`TheNav`):** signal dot with halo plus the wordmark in Space Grotesk 600 at 19px. Links in Inter 500 at 15px, `body` colour, turning `primary` on hover. "Email us" is a primary button.
+- **Nav (`TheNav`):** the `sg-logo.svg` logo at `h-11`. Links in Inter 500 at 15px, `body` colour, turning `primary` on hover. "Email us" is a primary button. Below `md` a hamburger opens an opaque `paper` panel that closes on Escape or on choosing a link.
 - **Hero (`TheHero`):** eyebrow, a display h1 whose last line is a slot strip of province names in `primary`, ending on "Canada." (it shows "Canada." straight away under `prefers-reduced-motion`, and screen readers always get "Canada."), a lead paragraph, a primary button plus a ghost button, and the white status card listing products with OK or Info chips.
-- **Audience strip (`AudienceStrip`):** white band, a "Working with" label in `subtle`, and audience names in Space Grotesk 500 at 18px.
+- **Audience strip (`AudienceStrip`):** white band, a "Trusted by" label in `subtle`, and client logos (only clients confirmed in `PRODUCT.md`).
 - **Service cards (`WhatWeDo`):** bordered white cards with ordinal, title and body. The last card is the `mint` "Something else?" card with an email link.
-- **Solution cards (`ReadySolutions`):** forest cards with an "Available now" chip. A dashed-border "And more" card closes the row.
+- **Solution cards (`ReadySolutions`):** forest cards with an "Available now" chip and a `neon-soft` line saying where each one is deployed. A dashed-border "And more" card closes the row.
 - **Approach steps (`OurApproach`):** an ordered list on forest, each step topped by a 2px `neon` rule.
-- **Who we serve (`WhoWeServe`):** a list of audiences in Inter 500 at 20px, separated by `line` hairlines.
 - **Contact panel (`ContactCta`):** a `primary` panel. The email address itself is the call to action, set large in Space Grotesk with a thick underline. There is no form.
 - **Footer (`TheFooter`):** one line on paper with the signal dot, "Ontario, Canada" and an auto-updating copyright year.
 

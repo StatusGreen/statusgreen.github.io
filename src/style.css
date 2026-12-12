@@ -62,6 +62,13 @@
   --radius-xl: 16px;
   --radius-2xl: 20px;
   --radius-full: 999px;
+
+  /* Small labels: status chips, card kickers */
+  --text-label: 0.8125rem;
+  --text-label--line-height: 1.4;
+
+  /* The One Shadow: hero status card only */
+  --shadow-card: 0 12px 32px rgba(15, 40, 32, 0.06);
 }
 
 :root {
@@ -79,6 +86,29 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: var(--color-signal-ring);
+  color: var(--color-ink-strong);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* On dark grounds the brand green disappears; use the pale neon instead */
+.bg-forest :focus-visible,
+.bg-primary :focus-visible {
+  outline-color: var(--color-neon-pale);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* Eyebrow label above section headings */

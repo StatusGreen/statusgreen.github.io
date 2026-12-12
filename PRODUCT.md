@@ -16,7 +16,7 @@ Status Green Solutions is a 3rd-party software consulting firm specializing in c
 
 ## Positioning
 
-Deep, narrow specialization in the Oracle Health Cerner PowerChart ecosystem — specifically custom PowerChart development using modern web based tools to provide user friendly interfaces to underlying patient data (specifically mPage development). A small, direct-access team already trusted inside major hospital networks (including Niagara Health, Waterloo Regional Health Network - WRHN, and Michael Garron Hospital - MGH). Status Green also provides custom CCL Report writing and development.
+Deep, narrow specialization in the Oracle Health Cerner PowerChart ecosystem — specifically custom PowerChart development using modern web based tools to provide user friendly interfaces to underlying patient data (specifically mPage development). A small, direct-access team already trusted inside major hospital networks (including Niagara Health, Waterloo Regional Health Network - WRHN, Michael Garron Hospital - MGH, Windsor Regional Hospital - WRH, and TransForm Shared Service Organization). Status Green also provides custom CCL Report writing and development.
 
 ## Operating Context
 
@@ -24,7 +24,7 @@ Clients are hospital networks/health systems running Oracle Health (formerly Cer
 
 ## Capabilities and Constraints
 
-Confirmed service types: custom PowerChart integrations; data reporting/interfacing. Other possible service types (e.g. SMART on FHIR/MPages third-party app embedding, workflow automation/clinical decision support) were not confirmed and should not be presented as offered until confirmed. Team size: 2. Time in business: 4 years. Full service list includes custom mpage development, CCL report writing and custom Discern Rules for logic based decisions. Key solutions are: Regimen Management mPage, Advanced Coder View, Patient Centred Appointements and PowerChart Search. Pricing is avaiable upon contact with Status Green.
+Confirmed service types: custom PowerChart integrations; data reporting/interfacing. Other possible service types (e.g. SMART on FHIR/MPages third-party app embedding, workflow automation/clinical decision support) were not confirmed and should not be presented as offered until confirmed. Team size: 2. Time in business: 4 years. Full service list includes custom mpage development, CCL report writing and custom Discern Rules for logic based decisions. Key solutions are: Regimen Management mPage, Advanced Coder View, Patient Centred Appointments and PowerChart Search. Pricing is available upon contact with Status Green.
 
 ## Brand Commitments
 
@@ -32,7 +32,7 @@ Name: Status Green Solutions (wordmark "SG" in a Serif style font). Canadian com
 
 ## Evidence on Hand
 
-Trusted by 3 hospital networks in Ontario (Niagara Health, WRHN and MGH). 4 years in business; team of 2. Successful implementation of intricate and customizable mPage for HIM Coders called Advanced Coder View at Niagara. Multiple implementations of the Regimen Management mPage, allowing clinicians to update Regiment Attributes, a functionality not present in the Oracle solution. Do not fabricate specifics beyond what is recorded above until that material is provided.
+Trusted by 5 healthcare organizations in Ontario (Niagara Health, WRHN, MGH, Windsor Regional Hospital and TransForm Shared Service Organization). 4 years in business; team of 2. Successful implementation of intricate and customizable mPage for HIM Coders called Advanced Coder View at Niagara. Multiple implementations of the Regimen Management mPage, allowing clinicians to update Regimen Attributes, a functionality not present in the Oracle solution. Do not fabricate specifics beyond what is recorded above until that material is provided.
 
 ## Product Principles
 

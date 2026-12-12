@@ -1,14 +1,19 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 import logo from '../assets/sg-logo.svg'
 
 const mobileOpen = ref(false)
+
+function closeOnEscape(e: KeyboardEvent) {
+  if (e.key === 'Escape') mobileOpen.value = false
+}
+onMounted(() => window.addEventListener('keydown', closeOnEscape))
+onBeforeUnmount(() => window.removeEventListener('keydown', closeOnEscape))
 
 const links = [
   { href: '#services', label: 'Services' },
   { href: '#solutions', label: 'Solutions' },
   { href: '#approach', label: 'Approach' },
-  { href: '#who', label: 'Who we serve' },
 ]
 </script>
 
@@ -46,7 +51,7 @@ const links = [
       </button>
     </div>
 
-    <div v-if="mobileOpen" id="mobile-nav" class="border-t border-line px-6 py-4 md:hidden">
+    <div v-if="mobileOpen" id="mobile-nav" class="border-t border-line bg-paper px-6 py-4 md:hidden">
       <nav class="flex flex-col gap-1 text-base font-medium" aria-label="Primary">
         <a v-for="link in links" :key="link.href" :href="link.href"
           class="py-2.5 text-body hover:text-primary" @click="mobileOpen = false">

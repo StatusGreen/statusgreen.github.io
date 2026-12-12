@@ -6,7 +6,6 @@ import CanadianGap from './components/CanadianGap.vue'
 import WhatWeDo from './components/WhatWeDo.vue'
 import ReadySolutions from './components/ReadySolutions.vue'
 import OurApproach from './components/OurApproach.vue'
-import WhoWeServe from './components/WhoWeServe.vue'
 import ContactCta from './components/ContactCta.vue'
 import TheFooter from './components/TheFooter.vue'
 </script>
@@ -21,7 +20,6 @@ import TheFooter from './components/TheFooter.vue'
       <WhatWeDo />
       <ReadySolutions />
       <OurApproach />
-      <WhoWeServe />
       <ContactCta />
     </main>
     <TheFooter />
