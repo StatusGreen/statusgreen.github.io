@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const solutions = [
+const solutions: { name: string; description: string; proof?: string }[] = [
   {
     name: 'Advanced Coder View',
     description: 'A customizable mPage that gives health information management coders a consolidated view of the chart, inside PowerChart.',
@@ -9,6 +9,11 @@ const solutions = [
     name: 'Regimen Management',
     description: 'Lets clinicians update regimen attributes directly in PowerChart, something the standard Oracle solution doesn’t offer.',
     proof: 'Multiple implementations',
+  },
+  {
+    name: 'PowerForm Search',
+    description: 'Clinicians search the PowerForms available to their position, open one straight into the patient’s chart, and keep their most-used forms as favourites.',
+    proof: 'In use at TransForm',
   },
 ]
 </script>
@@ -35,15 +40,7 @@ const solutions = [
         </span>
         <h3 class="font-display text-[28px] leading-[1.15] font-semibold">{{ s.name }}</h3>
         <p class="leading-[1.6] text-forest-muted">{{ s.description }}</p>
-        <p class="mt-auto pt-2 text-sm font-semibold text-neon-soft">{{ s.proof }}</p>
-      </div>
-      <div class="flex min-w-0 flex-[1_1_340px] flex-col gap-3.5 rounded-xl border border-dashed border-line-dashed p-9">
-        <h3 class="font-display text-[28px] leading-[1.15] font-semibold">And more</h3>
-        <p class="leading-[1.6] text-muted">
-          Patient Centred Appointments and PowerChart Search are also ready to deploy. Ask us what fits your problem.
-        </p>
-        <a href="mailto:info@statusgreensolutions.ca?subject=Solutions%20catalogue"
-          class="mt-auto font-semibold text-primary underline hover:text-primary-hover">Ask about the catalogue →</a>
+        <p v-if="s.proof" class="mt-auto pt-2 text-sm font-semibold text-neon-soft">{{ s.proof }}</p>
       </div>
     </div>
   </section>

@@ -22,7 +22,7 @@ No test suite or linter is configured.
 
 ## Structure
 
-- `index.html` → `src/main.ts` → `src/App.vue`, which composes the page from `src/components/*.vue` in order: `TheNav`, `TheHero`, `AudienceStrip`, `CanadianGap`, `WhatWeDo`, `ReadySolutions`, `OurApproach`, `ContactCta`, `TheFooter`. One section = one component; add new sections the same way rather than growing `App.vue` or an existing component.
+- `index.html` → `src/main.ts` → `src/App.vue`, which composes the page from `src/components/*.vue` in order: `TheNav`, `TheHero`, `AudienceStrip`, `WhatWeDo`, `ReadySolutions`, `OurApproach`, `ContactCta`, `TheFooter`. One section = one component; add new sections the same way rather than growing `App.vue` or an existing component.
 - `src/assets/` — logo SVGs (`sg-logo.svg` dark, `sg-logo-gray.svg` light-on-dark variant; `sg-logo.svg` is also the favicon) and `hospitals/` client logos (shown in `AudienceStrip`).
 - `src/style.css` — Tailwind entry, font imports, `@theme` tokens, and any global keyframes/utilities (e.g. the `eyebrow` section label) that don't fit a single component.
 

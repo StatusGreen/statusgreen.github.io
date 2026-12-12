@@ -133,16 +133,17 @@ All colours are theme tokens in `src/style.css` (`@theme`). Use the token class 
 - **Lead** (Inter 400, 18–20px, 1.55–1.65, `body` colour): the paragraph under a heading.
 - **Body** (Inter 400, 16px, 1.6, `muted` colour): card and step copy.
 - **Label** (Inter 600, 13px, the `text-label` token): status chips and the hero card kicker.
-- **Ordinals** (Space Grotesk 600, 15px, `primary` or `neon-soft`): "01"–"05" on services and "Step 1"–"Step 4" on the approach.
+- **Ordinals** (Space Grotesk 600, 15px, `primary` or `neon-soft`): "Step 1"–"Step 4" on the approach. Service cards use icons instead (below).
 
 ## Layout
 
 - **Container:** `max-w-[1200px] mx-auto`, with `px-6` padding on mobile and `md:px-8` from tablet up.
 - **Vertical rhythm:** sections use `py-20` on mobile and `md:py-28` from tablet up (`md:py-26` for services). The hero is a little tighter.
-- **Two-column pattern:** "Canadian gap" pairs a heading column (`flex-[1_1_380px]`) with a content column (`flex-[1_1_480px]`) in a wrapping flex row, so they stack on their own with no breakpoints needed.
+- **Two-column pattern:** The "What we do" intro pairs a heading column (`flex-[1_1_380px]`) with a content column (`flex-[1_1_480px]`) in a wrapping flex row, so they stack on their own with no breakpoints needed.
+- **Icon tiles:** service cards lead with a 44px `rounded-md` tile (`bg-primary-tint`, or `bg-surface` on `mint`) holding a 24px Lucide-style stroke icon in `primary` at 1.75 stroke width, inlined as SVG paths.
 - **Card grids:** wrapping flex with `gap-5` and `flex-[1_1_340px]` cards, so they reflow from 3 columns to 2 to 1. Services and approach steps use `flex-[1_1_240px]`, so their four items sit in one row on desktop and two by two on tablet.
 - **Band sequence:** paper (hero), surface strip (audience), paper (gap), surface (services), paper (solutions), forest (approach), then the primary contact panel on paper and the footer. Alternate grounds rather than stacking borders.
-- **Nav:** sticky, `bg-paper/95` with a backdrop blur. Inline links from `md` up, and a hamburger menu below `md`.
+- **Nav:** sticky, `bg-paper/95` with a backdrop blur. Logo and a single CTA only, no section links.
 
 ## Shapes
 
@@ -157,7 +158,7 @@ Button touch targets are at least 44px tall: `min-h-11` on the nav button and `m
 
 ## Components
 
-- **Nav (`TheNav`):** the `sg-logo.svg` logo at `h-11`. Links in Inter 500 at 15px, `body` colour, turning `primary` on hover. "Email us" is a primary button. Below `md` a hamburger opens an opaque `paper` panel that closes on Escape or on choosing a link.
+- **Nav (`TheNav`):** the `sg-logo.svg` logo at `h-13` (`md:h-16`). "Email us" is a primary button in Inter 500 at 15px that jumps to `#contact`; there are no section links or mobile menu.
 - **Hero (`TheHero`):** eyebrow, a display h1 whose last line is a slot strip of province names in `primary`, ending on "Canada." (it shows "Canada." straight away under `prefers-reduced-motion`, and screen readers always get "Canada."), a lead paragraph, a primary button plus a ghost button, and the white status card listing products with OK or Info chips.
 - **Audience strip (`AudienceStrip`):** white band, a "Trusted by" label in `subtle`, and client logos (only clients confirmed in `PRODUCT.md`).
 - **Service cards (`WhatWeDo`):** bordered white cards with ordinal, title and body. The last card is the `mint` "Something else?" card with an email link.

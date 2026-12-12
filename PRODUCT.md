@@ -32,7 +32,7 @@ Name: Status Green Solutions (wordmark "SG" in a Serif style font). Canadian com
 
 ## Evidence on Hand
 
-Trusted by 5 healthcare organizations in Ontario (Niagara Health, WRHN, MGH, Windsor Regional Hospital and TransForm Shared Service Organization). 4 years in business; team of 2. Successful implementation of intricate and customizable mPage for HIM Coders called Advanced Coder View at Niagara. Multiple implementations of the Regimen Management mPage, allowing clinicians to update Regimen Attributes, a functionality not present in the Oracle solution. Do not fabricate specifics beyond what is recorded above until that material is provided.
+Trusted by 5 healthcare organizations in Ontario (Niagara Health, WRHN, MGH, Windsor Regional Hospital and TransForm Shared Service Organization). 4 years in business; team of 2. Successful implementation of intricate and customizable mPage for HIM Coders called Advanced Coder View at Niagara. Multiple implementations of the Regimen Management mPage, allowing clinicians to update Regimen Attributes, a functionality not present in the Oracle solution. PowerForm Search (search and open PowerForms by position, with saved favourites) is in use at TransForm Shared Service Organization. Do not fabricate specifics beyond what is recorded above until that material is provided.
 
 ## Product Principles
 
