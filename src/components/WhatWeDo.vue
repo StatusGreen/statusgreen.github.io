@@ -45,7 +45,7 @@ const services = [
       <div class="flex flex-wrap gap-x-20 gap-y-8">
         <div class="flex min-w-0 flex-[1_1_380px] flex-col gap-4">
           <p class="eyebrow text-primary">What we do</p>
-          <h2 class="font-display text-[clamp(2rem,4vw,2.625rem)] leading-[1.1] font-semibold tracking-[-0.02em]">
+          <h2 class="type-heading">
             Developers for hire, fluent in PowerChart.
           </h2>
         </div>
@@ -71,7 +71,7 @@ const services = [
               <path v-for="d in s.icon" :key="d" :d="d" />
             </svg>
           </span>
-          <h3 class="text-xl font-semibold">{{ s.name }}</h3>
+          <h3 class="type-title">{{ s.name }}</h3>
           <p class="leading-[1.6] text-muted">{{ s.description }}</p>
         </div>
         <div class="flex min-w-0 flex-[1_1_240px] flex-col gap-2.5 rounded-lg bg-mint p-7">
@@ -81,7 +81,7 @@ const services = [
               <path v-for="d in ICONS.message" :key="d" :d="d" />
             </svg>
           </span>
-          <h3 class="text-xl font-semibold">Something else?</h3>
+          <h3 class="type-title">Something else?</h3>
           <p class="leading-[1.6] text-body">
             If it lives in your EMR and slows your team down, we can build it. Each one is shaped around your
             workflow, and built to stay easy to maintain long after go-live.

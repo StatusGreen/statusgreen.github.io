@@ -35,32 +35,48 @@ colors:
   on-primary-link: "#e5fff0"
 typography:
   display:
-    fontFamily: "Space Grotesk, system-ui, sans-serif"
-    fontSize: "clamp(2.25rem, 5.5vw, 3.75rem)"
-    fontWeight: 600
-    lineHeight: 1.05
+    fontFamily: "Poppins, Jost, Futura, system-ui, sans-serif"
+    fontSize: "clamp(2.25rem, 5.4vw, 3.75rem)"
+    fontWeight: 500
+    lineHeight: 1.08
     letterSpacing: "-0.025em"
   heading:
-    fontFamily: "Space Grotesk, system-ui, sans-serif"
-    fontSize: "clamp(2rem, 4vw, 2.625rem)"
-    fontWeight: 600
-    lineHeight: 1.1
+    fontFamily: "Poppins, Jost, Futura, system-ui, sans-serif"
+    fontSize: "clamp(1.875rem, 3.8vw, 2.5rem)"
+    fontWeight: 500
+    lineHeight: 1.15
     letterSpacing: "-0.02em"
+  card-title:
+    fontFamily: "Poppins, Jost, Futura, system-ui, sans-serif"
+    fontSize: "1.625rem"
+    fontWeight: 500
+    lineHeight: 1.2
+    letterSpacing: "-0.015em"
   title:
-    fontFamily: "Inter, system-ui, sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 600
+    fontFamily: "Poppins, Jost, Futura, system-ui, sans-serif"
+    fontSize: "1.1875rem"
+    fontWeight: 500
+    lineHeight: 1.3
+    letterSpacing: "-0.01em"
   body:
-    fontFamily: "Inter, system-ui, sans-serif"
+    fontFamily: "Jost, Futura, system-ui, sans-serif"
     fontSize: "1rem–1.25rem"
     fontWeight: 400
     lineHeight: 1.6
+  ui:
+    fontFamily: "Jost, Futura, system-ui, sans-serif"
+    fontSize: "0.9375rem"
+    fontWeight: 500
   eyebrow:
-    fontFamily: "Inter, system-ui, sans-serif"
+    fontFamily: "Jost, Futura, system-ui, sans-serif"
     fontSize: "0.875rem"
-    fontWeight: 600
-    letterSpacing: "0.08em"
+    fontWeight: 500
+    letterSpacing: "0.14em"
     textTransform: uppercase
+  label:
+    fontFamily: "Jost, Futura, system-ui, sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 600
 rounded:
   sm: "8px"
   md: "10px"
@@ -86,7 +102,7 @@ The tone is controlled, precise and calm, as a hospital-IT audience expects. Con
 - One dark `forest` band (How we work), plus dark cards for the ready-made solutions.
 - Status chips with real meaning: green means ready or available, blue means built to order.
 - A green status dot as the brand mark in the nav and footer, echoing the company name.
-- Space Grotesk headings over Inter body text.
+- Poppins headings over Jost text. Poppins is the face of the "status: green" wordmark itself, so every header speaks in the logo's voice; Jost is a quieter geometric sans for reading.
 - Flat surfaces separated by hairline borders, with one soft shadow (the hero status card).
 
 ## Colors
@@ -122,18 +138,21 @@ All colours are theme tokens in `src/style.css` (`@theme`). Use the token class 
 
 ## Typography
 
-**Display and headings:** Space Grotesk, weights 500, 600 and 700, self-hosted via `@fontsource/space-grotesk`.
-**Body and UI:** Inter, weights 400, 500 and 600, self-hosted via `@fontsource/inter`.
+**Headings:** Poppins 500 only (the wordmark's weight), self-hosted via `@fontsource/poppins/500.css`. Used for every heading level and nothing else.
+**Text and UI:** Jost (variable `wght`), self-hosted via `@fontsource-variable/jost`. Text on `forest` and `primary` grounds is set at 450 to offset light-on-dark thinning.
+
+Heading roles are `@utility` classes in `style.css` (`type-display`, `type-heading`, `type-card-title`, `type-title`) that own face, size, weight and tracking; components add only colour. Buttons, labels, ordinals and the large contact email are Jost.
 
 ### Hierarchy
-- **Display** (Space Grotesk 600, `clamp(2.25rem, 5.5vw, 3.75rem)`, 1.05, -0.025em): the hero h1 only.
-- **Heading** (Space Grotesk 600, `clamp(2rem, 4vw, 2.625rem)`, 1.1, -0.02em): section h2s.
-- **Card title** (Space Grotesk 600, 28px, 1.15): solution cards. Service and step titles use Inter 600 at 20px.
-- **Eyebrow** (the `eyebrow` utility in `style.css`: Inter 600, 14px, uppercase, 0.08em tracking): the short label above every section heading, coloured `primary`, or `neon-soft` / `neon-pale` on dark grounds.
-- **Lead** (Inter 400, 18–20px, 1.55–1.65, `body` colour): the paragraph under a heading.
-- **Body** (Inter 400, 16px, 1.6, `muted` colour): card and step copy.
-- **Label** (Inter 600, 13px, the `text-label` token): status chips and the hero card kicker.
-- **Ordinals** (Space Grotesk 600, 15px, `primary` or `neon-soft`): "Step 1"–"Step 4" on the approach. Service cards use icons instead (below).
+- **Display** (`type-display`: Poppins 500, `clamp(2.25rem, 5.4vw, 3.75rem)`, 1.08, -0.025em, balanced): the hero h1 only.
+- **Heading** (`type-heading`: Poppins 500, `clamp(1.875rem, 3.8vw, 2.5rem)`, 1.15, -0.02em, balanced): every section h2, the contact panel included.
+- **Card title** (`type-card-title`: Poppins 500, 26px, 1.2): solution cards.
+- **Title** (`type-title`: Poppins 500, 19px, 1.3): service card and approach step h3s.
+- **Eyebrow** (the `eyebrow` utility: Jost 500, 14px, uppercase, 0.14em tracking): the short label above every section heading, coloured `primary`, or `neon-soft` / `neon-pale` on dark grounds.
+- **Lead** (Jost 400, 18–20px, 1.55–1.65, `body` colour): the paragraph under a heading.
+- **Body** (Jost 400, 16px, 1.6, `muted` colour): card and step copy.
+- **Label** (Jost 600, 13px, the `text-label` token): status chips. The hero card kicker uses Jost 500 at 13px with 0.14em tracking, like the eyebrow.
+- **Ordinals** (Jost 600, 15px, 0.02em, `neon-soft`): "Step 1"–"Step 4" on the approach. Service cards use icons instead (below).
 
 ## Layout
 
@@ -158,13 +177,13 @@ Button touch targets are at least 44px tall: `min-h-11` on the nav button and `m
 
 ## Components
 
-- **Nav (`TheNav`):** the `sg-logo.svg` logo at `h-13` (`md:h-16`). "Email us" is a primary button in Inter 500 at 15px that jumps to `#contact`; there are no section links or mobile menu.
+- **Nav (`TheNav`):** the `sg-logo.svg` logo at `h-13` (`md:h-16`). "Email us" is a primary button in Jost 500 at 15px that jumps to `#contact`; there are no section links or mobile menu.
 - **Hero (`TheHero`):** eyebrow, a display h1 whose last line is a slot strip of province names in `primary`, ending on "Canada." (it shows "Canada." straight away under `prefers-reduced-motion`, and screen readers always get "Canada."), a lead paragraph, a primary button plus a ghost button, and the white status card listing products with OK or Info chips.
 - **Audience strip (`AudienceStrip`):** white band, a "Trusted by" label in `subtle`, and client logos (only clients confirmed in `PRODUCT.md`).
 - **Service cards (`WhatWeDo`):** bordered white cards with ordinal, title and body. The last card is the `mint` "Something else?" card with an email link.
 - **Solution cards (`ReadySolutions`):** forest cards with an "Available now" chip and a `neon-soft` line saying where each one is deployed. A dashed-border "And more" card closes the row.
 - **Approach steps (`OurApproach`):** an ordered list on forest, each step topped by a 2px `neon` rule.
-- **Contact panel (`ContactCta`):** a `primary` panel. The email address itself is the call to action, set large in Space Grotesk with a thick underline. There is no form.
+- **Contact panel (`ContactCta`):** a `primary` panel. The email address itself is the call to action, set large in Jost 500 with a thick underline. There is no form.
 - **Footer (`TheFooter`):** one line on paper with the signal dot, "Ontario, Canada" and an auto-updating copyright year.
 
 ## Do's and Don'ts
@@ -179,4 +198,4 @@ Button touch targets are at least 44px tall: `min-h-11` on the nav button and `m
 - **Don't** use `neon` colours on light grounds, or add shadows beyond the hero card.
 - **Don't** add gradients, illustrations, emoji or decorative colour. The audience is hospital IT and administration leadership.
 - **Don't** add a second dark band next to the forest band. One dark moment per page keeps it meaningful.
-- **Don't** bring back the old system (warm paper `#faf8f4`, Plus Jakarta Sans, IBM Plex Mono, the bright-green `#6ae861` highlight band). It has been replaced.
+- **Don't** bring back the old system (warm paper `#faf8f4`, Plus Jakarta Sans, IBM Plex Mono, the bright-green `#6ae861` highlight band), or the Inter and Space Grotesk pairing that followed it, or the brief Bodoni Moda headings. All have been replaced.

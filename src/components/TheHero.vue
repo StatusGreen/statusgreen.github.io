@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
 import { useSlotMachine, type SlotStep } from '../composables/useSlotMachine'
+import acvScreenshot from '../assets/acv-diagnostics.webp'
 
 // Slot-machine headline: words stacked bottom-up so the strip slides down and
 // each new word drops in from the top, ending on "Canada."
@@ -23,19 +24,12 @@ const SEQUENCE: SlotStep[] = [
 const { stripStyle, play: replayHeadline } = useSlotMachine(SLOT_WORDS.length, SEQUENCE, LINE)
 onMounted(replayHeadline)
 defineExpose({ replayHeadline })
-
-const products = [
-  { name: 'Advanced Coder View', status: 'Ready to deploy', kind: 'ok' },
-  { name: 'Regimen Management', status: 'Ready to deploy', kind: 'ok' },
-  { name: 'Your workflow problem', status: 'Built to order', kind: 'info' },
-] as const
 </script>
 
 <template>
-  <section id="top" class="mx-auto flex max-w-[1200px] flex-wrap items-center gap-16 px-6 pt-16 pb-20 md:px-8 md:pt-24 md:pb-22">
-    <div class="flex min-w-0 flex-[999_1_520px] flex-col gap-7">
-      <p class="eyebrow text-primary">Canadian EMR development · Oracle Health (Cerner)</p>
-      <h1 class="text-balance font-display text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.05] font-semibold tracking-[-0.025em] text-ink-strong">
+  <section id="top" class="mx-auto grid max-w-[1200px] items-center gap-12 px-6 pt-16 pb-20 md:px-8 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:pt-24 md:pb-22">
+    <div class="flex min-w-0 flex-col gap-7">
+      <h1 class="type-display text-ink-strong">
         Your EMR was built for the U.S. We make it work for
         <span class="sr-only">Canada.</span>
         <span aria-hidden="true" class="block h-[1.12em] overflow-hidden text-primary">
@@ -49,10 +43,6 @@ const products = [
         the everyday gaps American-built software leaves for Canadian hospitals.
       </p>
       <div class="flex flex-wrap gap-3 pt-2">
-        <a href="mailto:info@statusgreensolutions.ca"
-          class="inline-flex min-h-13 items-center rounded-md bg-primary px-6 py-4 font-semibold text-white transition-colors hover:bg-primary-hover">
-          Tell us about your problem
-        </a>
         <a href="#solutions"
           class="inline-flex min-h-13 items-center rounded-md border border-line-strong px-6 py-4 font-semibold text-primary transition-colors hover:bg-primary-tint">
           See ready-made solutions
@@ -60,20 +50,11 @@ const products = [
       </div>
     </div>
 
-    <div class="flex min-w-0 flex-[1_1_360px] flex-col gap-1 rounded-xl border border-line bg-surface p-7 shadow-card">
-      <p class="mb-3 text-label font-semibold tracking-[0.06em] text-subtle uppercase">Embedded in PowerChart</p>
-      <div v-for="p in products" :key="p.name"
-        class="flex items-center justify-between gap-3 border-t border-line-soft py-3.5">
-        <span class="font-semibold">{{ p.name }}</span>
-        <span class="inline-flex shrink-0 items-center gap-2 rounded-full px-2.5 py-1.5 text-label font-semibold"
-          :class="p.kind === 'ok' ? 'bg-ok-bg text-ok-ink' : 'bg-info-bg text-info-ink'">
-          <span class="h-2 w-2 rounded-full" :class="p.kind === 'ok' ? 'bg-signal' : 'bg-info'" />
-          {{ p.status }}
-        </span>
-      </div>
-      <p class="mt-3 text-sm leading-normal text-subtle">
-        No bolt-ons or external workarounds — every tool lives inside the clinician’s existing workflow.
-      </p>
+    <!-- Screenshot tilted like a monitor seen from the left, fading into the page on its left edge. -->
+    <div class="min-w-0 [perspective:1400px]">
+      <img :src="acvScreenshot" width="1600" height="800"
+        class="block aspect-[5/4] w-full rounded-xl border border-line bg-surface object-cover object-left-top shadow-card [mask-image:linear-gradient(to_right,transparent,black_40%)] md:[transform:rotateY(-18deg)_rotateX(4deg)] md:origin-left"
+        alt="Advanced Coder View inside PowerChart, showing the Diagnostics tab: a sidebar of chart sections beside a table of a test patient's imaging orders." />
     </div>
   </section>
 </template>

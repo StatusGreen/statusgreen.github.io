@@ -23,7 +23,7 @@ const solutions: { name: string; description: string; proof?: string }[] = [
     <div class="flex flex-wrap items-end justify-between gap-6">
       <div class="flex max-w-[680px] flex-col gap-4">
         <p class="eyebrow text-primary">Ready-made solutions</p>
-        <h2 class="font-display text-[clamp(2rem,4vw,2.625rem)] leading-[1.1] font-semibold tracking-[-0.02em]">
+        <h2 class="type-heading">
           Proven tools, ready for your environment.
         </h2>
       </div>
@@ -38,7 +38,7 @@ const solutions: { name: string; description: string; proof?: string }[] = [
         <span class="inline-flex items-center gap-2 self-start rounded-full bg-forest-raised px-2.5 py-1.5 text-label font-semibold text-neon-pale">
           <span class="h-2 w-2 rounded-full bg-neon" />Available now
         </span>
-        <h3 class="font-display text-[28px] leading-[1.15] font-semibold">{{ s.name }}</h3>
+        <h3 class="type-card-title">{{ s.name }}</h3>
         <p class="leading-[1.6] text-forest-muted">{{ s.description }}</p>
         <p v-if="s.proof" class="mt-auto pt-2 text-sm font-semibold text-neon-soft">{{ s.proof }}</p>
       </div>

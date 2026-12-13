@@ -10,7 +10,7 @@ Status Green Solutions' marketing site: a single-page Vue app deployed to GitHub
 
 - Vite + Vue 3 (`<script setup lang="ts">` SFCs) + TypeScript
 - Tailwind CSS v4, CSS-first config — theme tokens live in `src/style.css` under `@theme` (`--color-*`, `--font-*`, `--radius-*`), not a `tailwind.config.js`. `DESIGN.md`'s `{colors.*}` / `{rounded.*}` tokens map directly to these.
-- Fonts self-hosted via `@fontsource/*` packages, imported in `src/style.css`.
+- Fonts (Poppins 500 for headings, matching the logo wordmark; Jost for text) self-hosted via `@fontsource/poppins` and `@fontsource-variable/jost`, imported in `src/style.css`; type roles are `@utility` classes there (`type-display`, `type-heading`, `type-card-title`, `type-title`, `eyebrow`).
 
 ## Commands
 
