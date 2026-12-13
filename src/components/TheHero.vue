@@ -21,8 +21,10 @@ const SEQUENCE: SlotStep[] = [
   { at: 8800, step: 'last', mode: 'spin' },
 ]
 
-const { stripStyle, play: replayHeadline } = useSlotMachine(SLOT_WORDS.length, SEQUENCE, LINE)
-onMounted(replayHeadline)
+const REPLAY_EVERY = 2 * 60 * 1000 // ms
+
+const { stripStyle, play: replayHeadline, loop } = useSlotMachine(SLOT_WORDS.length, SEQUENCE, LINE)
+onMounted(() => loop(REPLAY_EVERY))
 defineExpose({ replayHeadline })
 </script>
 

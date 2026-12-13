@@ -24,7 +24,7 @@ const services = [
   {
     name: 'mPage development',
     icon: ICONS.dashboard,
-    description: 'Custom PowerChart views built with modern web tools, giving clinicians a clear way to see and update the patient data underneath.',
+    description: 'Custom mPages built with modern web tools, giving clinicians a clear way to access and understand the patient data.',
   },
   {
     name: 'CCL report writing',
@@ -40,7 +40,7 @@ const services = [
 </script>
 
 <template>
-  <section id="services" class="border-y border-line bg-surface">
+  <section id="services">
     <div class="mx-auto flex max-w-[1200px] flex-col gap-14 px-6 py-20 md:px-8 md:py-28">
       <div class="flex flex-wrap gap-x-20 gap-y-8">
         <div class="flex min-w-0 flex-[1_1_380px] flex-col gap-4">
@@ -51,13 +51,13 @@ const services = [
         </div>
         <div class="flex min-w-0 flex-[1_1_480px] flex-col gap-5 text-lg leading-[1.65] text-body">
           <p>
-            Most of today’s EMR ecosystem is designed for the American market. Canadian organizations are left
-            adapting tools that don’t reflect local regulations, funding and billing models, care pathways or
+            Most of today’s EMRs are designed for the American market. Canadian hospitals are left
+            adapting to tools that don’t meet government regulations, care pathways or
             clinical practice.
           </p>
           <p>
-            We close that gap from inside PowerChart. We build mPages, CCL reports and Discern Rules that fit the
-            workflow clinicians already know, so your system supports care delivery here instead of working around it.
+            We close that gap from inside the EMR. Building mPages, CCL reports and Discern Rules that fit the
+            workflow clinicians already know, so your system supports care delivery instead of working around it.
           </p>
         </div>
       </div>

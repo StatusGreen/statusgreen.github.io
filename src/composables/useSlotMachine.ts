@@ -1,7 +1,8 @@
 import { computed, onScopeDispose, ref } from 'vue'
 
 // Drives a vertical "slot machine" word strip: a stack of rows translated so
-// one row shows at a time. Call `play()` to (re)run the sequence from the top.
+// one row shows at a time. Call `play()` to (re)run the sequence from the top,
+// or `loop(ms)` to play now and replay every `ms` milliseconds.
 
 export type SlotMode = 'none' | 'tick' | 'spin'
 
@@ -23,6 +24,7 @@ export function useSlotMachine(count: number, sequence: SlotStep[], lineEm = 1.1
   const step = ref(0)
   const mode = ref<SlotMode>('none')
   let timers: number[] = []
+  let repeat: number | undefined
 
   const stripStyle = computed(() => ({
     transform: `translateY(-${((last - step.value) * lineEm).toFixed(2)}em)`,
@@ -56,6 +58,18 @@ export function useSlotMachine(count: number, sequence: SlotStep[], lineEm = 1.1
     }
   }
 
-  onScopeDispose(stop)
-  return { stripStyle, play, stop }
+  /** Play now, then replay every `intervalMs`, skipping beats while the tab is hidden. */
+  function loop(intervalMs: number) {
+    clearInterval(repeat)
+    play()
+    repeat = window.setInterval(() => {
+      if (!document.hidden) play()
+    }, intervalMs)
+  }
+
+  onScopeDispose(() => {
+    stop()
+    clearInterval(repeat)
+  })
+  return { stripStyle, play, loop, stop }
 }

@@ -1,15 +1,21 @@
 <script setup lang="ts">
+import logo from '../assets/sg-logo-gray.svg'
+
 const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer class="border-t border-line">
-    <div class="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-3 px-6 py-7 text-sm text-subtle md:px-8">
-      <span class="flex items-center gap-2">
-        <span class="h-2.5 w-2.5 rounded-full bg-signal" aria-hidden="true" />
-        Status Green Solutions · Ontario, Canada
+  <footer class="border-t border-forest-raised bg-forest text-forest-muted">
+    <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-6 py-7 text-sm md:px-8">
+      <span class="flex items-center gap-3">
+        <img :src="logo" alt="Status Green Solutions" class="h-10 w-auto" width="86" height="40" />
+        <span aria-hidden="true">·</span>
+        Ontario, Canada
       </span>
-      <span>&copy; {{ year }} Status Green Solutions. All rights reserved.</span>
+      <span class="flex flex-col gap-1 md:items-end">
+        <span>&copy; {{ year }} Status Green Solutions. All rights reserved.</span>
+        <span class="text-xs">This site was built with assistance from AI.</span>
+      </span>
     </div>
   </footer>
 </template>

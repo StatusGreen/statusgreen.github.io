@@ -6,9 +6,8 @@
         No forms. Just send us the problem.
       </h2>
       <p class="max-w-[680px] text-lg leading-[1.6] text-on-primary-muted">
-        Tell us what’s slowing your team down in PowerChart. We’re a team of two, four years in business, so you’ll
-        talk directly with the people who build it. We’ll reply to set up a conversation, scope the work and give you
-        pricing.
+        Tell us what’s impeading your team and talk directly with the people who build the solutions.
+        We’ll reply to set up a conversation, scope the work and give you pricing.
       </p>
       <a href="mailto:info@statusgreensolutions.ca"
         class="text-[clamp(1.5rem,3.5vw,2.25rem)] font-medium wrap-anywhere text-on-primary-link underline decoration-2 underline-offset-8 transition-colors hover:text-white">

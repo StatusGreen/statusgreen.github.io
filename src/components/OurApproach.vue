@@ -1,9 +1,8 @@
 <script setup lang="ts">
 const steps = [
-  { title: 'Understand the workflow', description: 'We start with how care is really delivered on your floors.' },
-  { title: 'Find the friction', description: 'We pinpoint where generic or U.S.-focused builds get in the way.' },
-  { title: 'Build it in', description: 'Targeted tools embedded in PowerChart, not bolted on beside it.' },
-  { title: 'Hand over, sustainably', description: 'We work with your stakeholders so the solution scales and lasts.' },
+  { title: 'Find the friction', description: 'We work with you to understand where generic builds get in the way.' },
+  { title: 'EMR Integrated', description: 'Tools embedded in PowerChart, not bolted on beside it.' },
+  { title: 'Long-Term Sustainabilty', description: 'We work with your teams so solutions scale and last.' },
 ]
 </script>
 
@@ -13,10 +12,10 @@ const steps = [
       <div class="flex max-w-[720px] flex-col gap-4">
         <p class="eyebrow text-neon-soft">How we work</p>
         <h2 class="type-heading text-white">
-          Clinician-first. System-aware. Scoped as a project.
+          Your Workflow Fisrt. Built to Your Needs.
         </h2>
         <p class="text-lg leading-[1.6] text-forest-muted">
-          Every engagement is defined around one problem and one outcome — no open-ended retainers.
+          Every engagement is defined around solving a problem affecting your team.
         </p>
       </div>
 
