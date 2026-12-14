@@ -6,8 +6,8 @@ import acvScreenshot from '../assets/acv-diagnostics.webp'
 // Slot-machine headline: words stacked bottom-up so the strip slides down and
 // each new word drops in from the top, ending on "Canada."
 const SLOT_WORDS = [
-  'Ontario.', 'Québec.', 'British Columbia.', 'Alberta.', 'Manitoba.', 'Nova Scotia.',
-  'Saskatchewan.', 'New Brunswick.', 'P.E.I.', 'Newfoundland.', 'Ontario.', 'Québec.',
+  'Ontario.', 'New Brunswick.', 'British Columbia.', 'Alberta.', 'Manitoba.', 'Nova Scotia.',
+  'Saskatchewan.', 'P.E.I.', 'Newfoundland.', 'Ontario.', 'Québec.',
   'Alberta.', 'Manitoba.', 'Canada.',
 ]
 const LINE = 1.12 // em, height of one slot row
