@@ -2,7 +2,7 @@
 const steps = [
   { title: 'Find the friction', description: 'We work with you to understand where generic builds get in the way.' },
   { title: 'EMR Integrated', description: 'Tools embedded in PowerChart, not bolted on beside it.' },
-  { title: 'Long-Term Sustainabilty', description: 'We work with your teams so solutions scale and last.' },
+  { title: 'Long-Term Sustainability', description: 'We work with your teams so solutions scale and last.' },
 ]
 </script>
 
@@ -12,7 +12,7 @@ const steps = [
       <div class="flex max-w-[720px] flex-col gap-4">
         <p class="eyebrow text-neon-soft">How we work</p>
         <h2 class="type-heading text-white">
-          Your Workflow Fisrt. Built to Your Needs.
+          Your Workflow First. Built to Your Needs.
         </h2>
         <p class="text-lg leading-[1.6] text-forest-muted">
           Every engagement is defined around solving a problem affecting your team.

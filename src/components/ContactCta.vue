@@ -6,7 +6,7 @@
         No forms. Just send us the problem.
       </h2>
       <p class="max-w-[680px] text-lg leading-[1.6] text-on-primary-muted">
-        Tell us what’s impeading your team and talk directly with the people who build the solutions.
+        Tell us what’s impeding your team and talk directly with the people who build the solutions.
         We’ll reply to set up a conversation, scope the work and give you pricing.
       </p>
       <a href="mailto:info@statusgreensolutions.ca"
