@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+   "name": "statusgreen-site",
+   "compatibility_date": "2026-08-09",
+   "assets": {
+     "directory": "./dist"
+   },
+   "route": "dev.statusgreensolutions.com",
+   "env": {
+     "dev": {
+       "route": "dev.statusgreensolutions.com"
+     }
+   }
+}
